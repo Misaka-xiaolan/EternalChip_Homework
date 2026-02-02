@@ -1,5 +1,5 @@
 Load "03_FreeRTOS_Led_Timer\\03_FreeRTOS_Led_Timer.axf" 
-Set JLink Project File to "e:\LX_Project\EternalChip_Homework\Stage4\03_FreeRTOS_Led_Timer\MDK-ARM\JLinkSettings.ini"* JLink Info: Device "STM32F411CE" selected.
+Set JLink Project File to "e:\LX_Project\EternalChip_Homework\Stage4\04_FreeRTOS_Led_Timer_0copy\MDK-ARM\JLinkSettings.ini"* JLink Info: Device "STM32F411CE" selected.
 
 JLink info:
 ------------
@@ -12,7 +12,7 @@ Feature(s) : GDB, RDI, FlashBP, FlashDL, JFlash
 * JLink Info: InitTarget() start
 * JLink Info: SWD selected. Executing JTAG -> SWD switching sequence.
 * JLink Info: DAP initialized successfully.
-* JLink Info: InitTarget() end - Took 14.7ms
+* JLink Info: InitTarget() end - Took 14.9ms
 * JLink Info: Found SW-DP with ID 0x2BA01477
 * JLink Info: DPIDR: 0x2BA01477
 * JLink Info: CoreSight SoC-400 or earlier
@@ -54,5 +54,5 @@ Erase Done.Programming Done.Verify OK.* JLink Info: Memory map 'before startup c
 * JLink Info: Memory map 'after startup completion point' is active
 Application running ...
 * JLink Info: OnDisconnectTarget() start
-* JLink Info: OnDisconnectTarget() end - Took 1.24ms
-Flash Load finished at 16:01:22
+* JLink Info: OnDisconnectTarget() end - Took 1.42ms
+Flash Load finished at 19:38:57

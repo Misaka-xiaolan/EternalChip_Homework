@@ -87,11 +87,11 @@ void key_task_func(void *args)
 {
     key_status_t key_ret = KEY_OK;
     key_press_status_t key_value = KEY_NOT_PRESSED;
-    key_event_t key_event = {0};
+    key_event_t* key_event = NULL;
     uint32_t first_trigger_tick = 0;
     uint32_t event_idx = 0;
     key_queue = xQueueCreate(10, sizeof(key_press_status_t));
-    irq_key_queue = xQueueCreate(10, sizeof(key_event_t));
+    irq_key_queue = xQueueCreate(10, 4);
     if (key_queue == NULL || irq_key_queue == NULL)
     {
         printf("key_queue failed!\r\n");
@@ -105,26 +105,26 @@ void key_task_func(void *args)
     {
         if (xQueueReceive(irq_key_queue, &key_event, portMAX_DELAY) == pdTRUE)
         {
-            if (key_event.edge == KEY_RISING && event_idx == 0)
+            if (key_event->edge == KEY_RISING && event_idx == 0)
             {
                 printf("invaild rising edge!\r\n");
             }
-            else if (key_event.edge == KEY_FALLING && event_idx == 0)
+            else if (key_event->edge == KEY_FALLING && event_idx == 0)
             {
 
                 printf("falling edge received\r\n");
-                first_trigger_tick = key_event.tick;
+                first_trigger_tick = key_event->tick;
                 event_idx = 1;
             }
-            else if (key_event.edge == KEY_RISING && event_idx == 1)
+            else if (key_event->edge == KEY_RISING && event_idx == 1)
             {
-                if ((uint32_t)(key_event.tick - first_trigger_tick) < 10)
+                if ((uint32_t)(key_event->tick - first_trigger_tick) < 10)
                 {
                     printf("key rising debouncing...\r\n");
                 }
                 else
                 {
-                    if ((uint32_t)(key_event.tick - first_trigger_tick) > SHORT_PRESS_TIME)
+                    if ((uint32_t)(key_event->tick - first_trigger_tick) > SHORT_PRESS_TIME)
                     {
                         key_value = KEY_LONG_PRESSED;
                         xQueueSend(key_queue, &key_value, portMAX_DELAY);
@@ -148,16 +148,27 @@ KEY_CALLBACK
 {
     BaseType_t xHigherPrioritTaskWoken;
     static key_edge_t key_edge = KEY_FALLING;
+    static key_event_t rising_event = 
+    {
+        .edge = KEY_RISING,
+        .tick = 0
+    };
+
+    static key_event_t falling_event = 
+    {
+        .edge = KEY_FALLING,
+        .tick = 0
+    };
+
+    key_event_t* p_falling_event = &falling_event;
+    key_event_t* p_rising_event = &rising_event;
+
     GPIO_InitTypeDef GPIO_InitStruct = {0};
     if (key_edge == KEY_FALLING)
     {
-        key_event_t key_event = 
-        {
-            .edge = KEY_FALLING,
-            .tick = HAL_GetTick()
-        };
+        falling_event.tick = HAL_GetTick();
         // printf("key falling detected\r\n");
-        xQueueSendFromISR(irq_key_queue, &key_event, &xHigherPrioritTaskWoken);
+        xQueueSendFromISR(irq_key_queue, &p_falling_event, &xHigherPrioritTaskWoken);
         GPIO_InitStruct.Pin = KEY_Pin;
         GPIO_InitStruct.Mode = GPIO_MODE_IT_RISING;
         GPIO_InitStruct.Pull = GPIO_PULLUP;
@@ -166,13 +177,9 @@ KEY_CALLBACK
     }
     else if (key_edge == KEY_RISING)
     {
-        key_event_t key_event = 
-        {
-            .edge = KEY_RISING,
-            .tick = HAL_GetTick()
-        };
+        rising_event.tick = HAL_GetTick();
         // printf("key rising detected\r\n");
-        xQueueSendFromISR(irq_key_queue, &key_event, &xHigherPrioritTaskWoken);
+        xQueueSendFromISR(irq_key_queue, &p_rising_event, &xHigherPrioritTaskWoken);
         GPIO_InitStruct.Pin = KEY_Pin;
         GPIO_InitStruct.Mode = GPIO_MODE_IT_FALLING;
         GPIO_InitStruct.Pull = GPIO_PULLUP;
