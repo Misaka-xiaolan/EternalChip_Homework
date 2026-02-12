@@ -1,0 +1,335 @@
+{
+    "Session": "default",
+    "Sessions": {
+        "default": {
+            "SessionData": {
+                "1_2048x1152": {
+                    "AnalysisLog": {
+                        "Dock Area": 8,
+                        "Dock In Drawer Mode": false,
+                        "Dock Is Floating": false,
+                        "Dock Tab Group": [
+                        ]
+                    },
+                    "DockWidgets": {
+                        "FloatingWidgetOrder": [
+                        ],
+                        "OpenWindows": {
+                            "00SuggestionsBrowser": {
+                                "height": 984,
+                                "width": 250
+                            },
+                            "01ProjectOverviewWidget": {
+                                "height": 467,
+                                "width": 250
+                            },
+                            "02EntityFilter": {
+                                "height": 490,
+                                "width": 250
+                            },
+                            "03InfoBrowserWidget_0": {
+                                "height": 488,
+                                "width": 268
+                            }
+                        },
+                        "TabGroupFrontWidgets": [
+                            "ProjectOverviewWidget"
+                        ]
+                    },
+                    "EntityFilter": {
+                        "Dock Area": 1,
+                        "Dock In Drawer Mode": false,
+                        "Dock Is Floating": false,
+                        "Dock Tab Group": [
+                            "ProjectOverviewWidget"
+                        ]
+                    },
+                    "InfoBrowserWidget_0": {
+                        "Dock Area": 1,
+                        "Dock In Drawer Mode": false,
+                        "Dock Is Floating": false,
+                        "Dock Tab Group": [
+                        ]
+                    },
+                    "IssueBrowser": {
+                        "Dock Area": 8,
+                        "Dock In Drawer Mode": false,
+                        "Dock Is Floating": false,
+                        "Dock Tab Group": [
+                        ]
+                    },
+                    "Locator": {
+                        "Dock Area": 8,
+                        "Dock In Drawer Mode": false,
+                        "Dock Is Floating": false,
+                        "Dock Tab Group": [
+                        ]
+                    },
+                    "ProjectOverviewWidget": {
+                        "Dock Area": 1,
+                        "Dock In Drawer Mode": false,
+                        "Dock Is Floating": false,
+                        "Dock Tab Group": [
+                            "EntityFilter"
+                        ]
+                    },
+                    "SuggestionsBrowser": {
+                        "Dock Area": 2,
+                        "Dock In Drawer Mode": false,
+                        "Dock Is Floating": false,
+                        "Dock Tab Group": [
+                        ]
+                    }
+                },
+                "EditorWindowList": [
+                    "./User/task_B.c"
+                ],
+                "EditorWindowSetting": {
+                    "407d41908c77f22c950a3a92f1580ac4": {
+                        "anchor": {
+                            "line": 18,
+                            "offset": 5
+                        },
+                        "caret": {
+                            "line": 18,
+                            "offset": 11
+                        },
+                        "container": 1,
+                        "height": 984,
+                        "hscroll": 0,
+                        "isMaximized": false,
+                        "vscroll": 0,
+                        "width": 1518,
+                        "x": 0,
+                        "y": 0
+                    },
+                    "44aadf18b8b883b64908604f28bb3d72": {
+                        "anchor": {
+                            "line": 68,
+                            "offset": 4
+                        },
+                        "caret": {
+                            "line": 68,
+                            "offset": 8
+                        },
+                        "container": 1,
+                        "height": 984,
+                        "hscroll": 0,
+                        "isMaximized": false,
+                        "vscroll": 51,
+                        "width": 1518,
+                        "x": 0,
+                        "y": 0
+                    },
+                    "8dbeb8ace8100f962a0218a2ecf6adf3": {
+                        "anchor": {
+                            "line": 520,
+                            "offset": 0
+                        },
+                        "caret": {
+                            "line": 520,
+                            "offset": 0
+                        },
+                        "container": 1,
+                        "height": 984,
+                        "hscroll": 0,
+                        "isMaximized": false,
+                        "vscroll": 488,
+                        "width": 1518,
+                        "x": 0,
+                        "y": 0
+                    },
+                    "bc035a0500efe415e8d0ffe99cee3432": {
+                        "anchor": {
+                            "line": 71,
+                            "offset": 5
+                        },
+                        "caret": {
+                            "line": 71,
+                            "offset": 21
+                        },
+                        "container": 1,
+                        "height": 984,
+                        "hscroll": 0,
+                        "isMaximized": false,
+                        "vscroll": 63,
+                        "width": 1518,
+                        "x": 0,
+                        "y": 0
+                    },
+                    "d2e838718dffc6c23c4c980f20a0af8f": {
+                        "anchor": {
+                            "line": 8,
+                            "offset": 47
+                        },
+                        "caret": {
+                            "line": 8,
+                            "offset": 47
+                        },
+                        "container": 1,
+                        "height": 984,
+                        "hscroll": 0,
+                        "isMaximized": false,
+                        "vscroll": 0,
+                        "width": 1518,
+                        "x": 0,
+                        "y": 0
+                    }
+                },
+                "EntityFilter": {
+                    "LastEntityFilterUsed": "Files"
+                },
+                "GraphicFilterSettings": {
+                    "Enabled": false
+                },
+                "IBExpansions": {
+                    "InfoBrowserWidget": [
+                        "Jovial References",
+                        "Python References",
+                        "WEB References",
+                        "WEB Possible References",
+                        "Asm References",
+                        "Ada References",
+                        "Ftn References",
+                        "VHDL References",
+                        "c# References",
+                        "C++ References",
+                        "Java References",
+                        "basic References",
+                        "Pascal References"
+                    ]
+                },
+                "IBOptions": {
+                },
+                "InfoBrowserWindowManager": {
+                    "InfoBrowserFileSyncInst": -1,
+                    "InfoBrowserSyncInst": [
+                        "0"
+                    ]
+                },
+                "LastAccessedPid": "27752",
+                "LastDisplayGroup": "1_2048x1152",
+                "MaintainEditorHistory": {
+                    "FileRanges": {
+                        "0": {
+                            "ColumnBegin": 0,
+                            "ColumnEnd": 0,
+                            "FilePath": "./Core/Src/main.c",
+                            "LineBegin": 1,
+                            "LineEnd": 1
+                        },
+                        "1": {
+                            "ColumnBegin": 4,
+                            "ColumnEnd": 8,
+                            "FilePath": "./Core/Src/main.c",
+                            "LineBegin": 69,
+                            "LineEnd": 69
+                        },
+                        "10": {
+                            "ColumnBegin": 5,
+                            "ColumnEnd": 11,
+                            "FilePath": "./User/task_B.c",
+                            "LineBegin": 12,
+                            "LineEnd": 12
+                        },
+                        "2": {
+                            "ColumnBegin": 5,
+                            "ColumnEnd": 21,
+                            "FilePath": "./Core/Src/freertos.c",
+                            "LineBegin": 72,
+                            "LineEnd": 72
+                        },
+                        "3": {
+                            "ColumnBegin": 0,
+                            "ColumnEnd": 0,
+                            "FilePath": "./UserMiddlewares/easylogger/src/elog.c",
+                            "LineBegin": 521,
+                            "LineEnd": 521
+                        },
+                        "4": {
+                            "ColumnBegin": 5,
+                            "ColumnEnd": 21,
+                            "FilePath": "./Core/Src/freertos.c",
+                            "LineBegin": 72,
+                            "LineEnd": 72
+                        },
+                        "5": {
+                            "ColumnBegin": 4,
+                            "ColumnEnd": 8,
+                            "FilePath": "./Core/Src/main.c",
+                            "LineBegin": 69,
+                            "LineEnd": 69
+                        },
+                        "6": {
+                            "ColumnBegin": 0,
+                            "ColumnEnd": 0,
+                            "FilePath": "./User/task_A.c",
+                            "LineBegin": 1,
+                            "LineEnd": 1
+                        },
+                        "7": {
+                            "ColumnBegin": 5,
+                            "ColumnEnd": 11,
+                            "FilePath": "./User/task_A.c",
+                            "LineBegin": 19,
+                            "LineEnd": 19
+                        },
+                        "8": {
+                            "ColumnBegin": 4,
+                            "ColumnEnd": 8,
+                            "FilePath": "./Core/Src/main.c",
+                            "LineBegin": 69,
+                            "LineEnd": 69
+                        },
+                        "9": {
+                            "ColumnBegin": 0,
+                            "ColumnEnd": 0,
+                            "FilePath": "./User/task_B.c",
+                            "LineBegin": 1,
+                            "LineEnd": 1
+                        },
+                        "size": 11
+                    },
+                    "index": 10
+                },
+                "MiscSaveStates": {
+                    "entitySelected": "@l./Drivers/CMSIS/DSP/DSP_Lib_TestSuite/RefLibs/src/BasicMathFunctions/abs.c",
+                    "ib": "entity:||:@l./User/task_B.c",
+                    "projectOverviewCharts": "true",
+                    "projectOverviewChartsPosition": 1,
+                    "projectOverviewChartsSelected": "false",
+                    "projectOverviewChartsWorkspace": 0,
+                    "selection": "task_B.c"
+                },
+                "ProjectUI": {
+                    "projectview": [
+                        "Core",
+                        "Core/Src",
+                        "User"
+                    ],
+                    "projectviewcuritem": "User/task_B.c",
+                    "projectviewselection": [
+                        "User/task_B.c"
+                    ]
+                },
+                "SplitWorkspace1SelectedTab": "./User/task_B.c",
+                "SplitWorkspace1Tabs": [
+                    "./User/task_B.c"
+                ],
+                "SplittableWorkspace": {
+                    "active workspace": 0,
+                    "primary ws size": 1518,
+                    "split orientation": -1
+                },
+                "analysis": {
+                    "background": {
+                        "started": true
+                    }
+                },
+                "projectconfigure": {
+                    "last config panel": "Languages"
+                }
+            }
+        }
+    }
+}
